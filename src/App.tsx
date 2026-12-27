@@ -93,7 +93,7 @@ function AppShell() {
 
   return (
     <>
-      {!isPortal && <Navbar />}
+      {!isPortal && <Navbar key={path} />}
       <main
         id="main-content"
         className={isPortal ? '' : 'page-main'}

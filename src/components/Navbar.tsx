@@ -19,7 +19,6 @@ export default function Navbar() {
     return () => window.removeEventListener('scroll', onScroll);
   }, [isPortal]);
 
-  useEffect(() => { setMenuOpen(false); }, [path]);
 
   if (isPortal) return null;
 
