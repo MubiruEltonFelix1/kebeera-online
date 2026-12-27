@@ -77,7 +77,11 @@ export default function Navbar() {
               </button>
               <button
                 className="btn btn--primary navbar__cta"
-                onClick={() => navigate('/product')}
+                onClick={() => {
+                  const scanner = document.querySelector<HTMLDialogElement>('#crop-scanner');
+                  if (scanner) scanner.showModal();
+                  else navigate('/product');
+                }}
                 aria-label="Try Crop Diagnosis"
               >
                 Try Crop Diagnosis

@@ -1,0 +1,321 @@
+.orchard {
+  --pine: #103e2d;
+  background: #f9faf2;
+  color: var(--pine);
+}
+.orchard section {
+  width: min(1160px, 90%);
+  margin: auto;
+  padding: clamp(44px, 5vw, 88px) 0;
+}
+.orchardHero,
+.farmStory {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5%;
+  align-items: center;
+}
+.overline,
+.hint,
+.orchardActions,
+.orchard button:not(.leafView) {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+}
+.overline,
+.caption small {
+  font: 700 11px/1.4 var(--font-sans);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}
+.orchard h1,
+.orchard h2,
+.orchard h3 {
+  color: var(--pine);
+}
+.orchard h1 {
+  font-size: clamp(44px, 5.55vw, 76px);
+  letter-spacing: -0.07em;
+  line-height: 1.07;
+  margin: 24px 0;
+}
+.orchard em {
+  font:
+    italic 1.12em/1 Georgia,
+    serif;
+  letter-spacing: -0.065em;
+  color: #387a36;
+}
+.orchard p {
+  font-size: 18px;
+  line-height: 1.62;
+  max-width: 40ch;
+  color: #455c50;
+  margin: 16px 0 28px;
+}
+.orchardActions {
+  flex-wrap: wrap;
+}
+.orchard button:not(.leafView) {
+  justify-content: center;
+  padding: 16px 22px;
+  background: var(--pine);
+  color: white;
+  border-radius: 40px;
+  font-size: 15px;
+  font-weight: 600;
+}
+.orchard button.quiet,
+.orchard button.dismiss {
+  background: transparent;
+  color: var(--pine);
+  border: 1px solid #bbc9bf;
+}
+.orchard button:not(.leafView):hover {
+  background: #c5f467;
+  color: var(--pine);
+}
+.hint {
+  font-size: 13px;
+  margin-top: 17px;
+  color: #526b55;
+}
+.leafView,
+.reviewLeaf {
+  position: relative;
+  overflow: hidden;
+  border-radius: 30px;
+  background: #162b21;
+}
+.leafView {
+  aspect-ratio: 1;
+  width: 100%;
+  color: white;
+  text-align: left;
+}
+.leafView img,
+.farmStory img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s;
+}
+.leafView:hover img {
+  transform: scale(1.05);
+}
+.caption,
+.sampleTag,
+.finder {
+  position: absolute;
+}
+.sampleTag {
+  top: 5%;
+  left: 5%;
+  border: 1px solid #ffffff55;
+  background: #102913cf;
+  color: #daff9a;
+  padding: 8px 14px;
+  border-radius: 24px;
+  font-size: 13px;
+}
+.finder {
+  inset: 21%;
+  border: 2px solid white;
+  border-radius: 20px;
+  mask: conic-gradient(at 50% 50%, black, black);
+  clip-path: polygon(
+    0 0,
+    16% 0,
+    16% 16%,
+    84% 16%,
+    84% 0,
+    100% 0,
+    100% 16%,
+    84% 16%,
+    84% 84%,
+    100% 84%,
+    100% 100%,
+    84% 100%,
+    84% 84%,
+    16% 84%,
+    16% 100%,
+    0 100%,
+    0 84%,
+    16% 84%,
+    16% 16%,
+    0 16%
+  );
+}
+.caption {
+  inset: auto 0 0;
+  padding: 18% 6% 5%;
+  background: linear-gradient(transparent, #061d12ed);
+  font-size: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.caption small {
+  display: block;
+  color: #dbefcd;
+}
+.scanSymbol {
+  display: grid;
+  place-items: center;
+  background: #c5f467;
+  color: #153a21;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+}
+.orchard h2 {
+  font-size: clamp(32px, 3.3vw, 48px);
+  letter-spacing: -0.05em;
+}
+.guide {
+  border-block: 1px solid #d0daca;
+}
+.guide > div {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5%;
+  margin-top: 36px;
+}
+.guide svg {
+  margin-bottom: 14px;
+  color: #448235;
+}
+.guide p {
+  font-size: 16px;
+  margin-bottom: 0;
+}
+.farmStory img {
+  height: 340px;
+  border-radius: 24px;
+  object-position: 50% 40%;
+}
+.farmStory h2 {
+  margin-top: 20px;
+}
+.farmStory a {
+  font-weight: bold;
+  color: var(--pine);
+}
+.orchard dialog {
+  margin: auto;
+  width: min(480px, 94%);
+  max-height: 92dvh;
+  padding: 28px;
+  border-radius: 24px;
+  background: white;
+  border: none;
+  color: var(--pine);
+}
+.orchard dialog::backdrop {
+  background: #031e14b8;
+}
+.orchard dialog h2 {
+  font-size: 28px;
+  padding-right: 42px;
+  margin-bottom: 24px;
+}
+.orchard dialog p,
+.orchard li {
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 12px auto;
+}
+.orchard dialog ul {
+  padding-left: 18px;
+  list-style: disc;
+}
+.orchard button.dismiss {
+  position: absolute;
+  right: 16px;
+  top: 18px;
+  padding: 10px;
+}
+.dropLeaf {
+  padding: 22px 14px 8px;
+  border: 1px dashed #819e87;
+  border-radius: 18px;
+  text-align: center;
+  background: #f6f9ef;
+}
+.dropLeaf button {
+  width: 100%;
+  margin: 12px auto;
+}
+.reviewLeaf img {
+  width: 100%;
+  height: min(32vh, 290px);
+  object-fit: contain;
+  display: block;
+}
+.reviewLeaf {
+  margin-bottom: 18px;
+  border-radius: 16px;
+}
+.sweeping:after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 3px;
+  background: #c5f467;
+  box-shadow: 0 0 18px 6px #c5f46788;
+  animation: sweep 1s ease-in-out infinite alternate;
+}
+@keyframes sweep {
+  from {
+    top: 4%;
+  }
+  to {
+    top: 96%;
+  }
+}
+.orchard [role="alert"] {
+  color: #982813;
+}
+@media (max-width: 940px) {
+  .orchard button:not(.leafView):not(.dismiss) {
+    padding: 14px;
+    font-size: 14px;
+  }
+}
+@media (max-width: 760px) {
+  .orchardHero,
+  .farmStory,
+  .guide > div {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .orchard h1 {
+    font-size: 10.7vw;
+  }
+  .orchard p {
+    font-size: 16px;
+  }
+  .farmStory img {
+    height: 260px;
+  }
+  .guide svg {
+    margin-bottom: 6px;
+  }
+  .guide p {
+    margin-top: 6px;
+  }
+  .orchard button.quiet {
+    padding-inline: 10px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sweeping:after {
+    animation: none;
+  }
+  .leafView:hover img {
+    transform: none;
+  }
+}
